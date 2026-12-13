@@ -16,7 +16,6 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 NAV = [
     ("media/index.html", "メディア・制作"),
     ("performance/index.html", "演奏・レコーディング"),
-    ("choirs/index.html", "ホーム合唱団"),
     ("requests/index.html", "ご依頼について"),
     ("seminar/index.html", "セミナー"),
     ("lesson/index.html", "レッスン"),
@@ -24,6 +23,12 @@ NAV = [
     ("contact/index.html", "お問い合わせ"),
 ]
 STORE = "https://aizawanotes.shop/"
+
+# 下の段（ホーム合唱団）。会社にとってもいちばん大事な活動なので、直接飛べるようにする
+CHOIRS = [
+    ("choirs/aikon/index.html", "あい混声合唱団"),
+    ("choirs/yumecan/index.html", "女声合唱団 ゆめの缶詰"),
+]
 
 FOOTER_LINKS = [
     ("contact/index.html#company", "会社概要"),
@@ -52,9 +57,16 @@ def header(base, current):
         items.append(f'<a href="{href(base, path)}"{cur}>{name}</a>')
     items.append(f'<a class="nav-store" href="{STORE}">{BAG}オフィシャルストア</a>')
     nav = "\n".join(items)
-    return (f'<!-- header -->\n<header class="site-header">\n<div class="wrap">\n'
+    choirs = []
+    for path, name in CHOIRS:
+        cur = ' aria-current="page"' if path == current else ""
+        choirs.append(f'<a href="{href(base, path)}"{cur}>{name}</a>')
+    choir_nav = "\n".join(choirs)
+    return (f'<!-- header -->\n<header class="site-header">\n<div class="wrap header-main">\n'
             f'<a class="site-logo" href="{base}index.html"><img src="{base}assets/img/logo.png" alt="AizawaNotes アイザワノーツ" width="640" height="137"></a>\n'
-            f'<nav class="site-nav" aria-label="メインメニュー">\n{nav}\n</nav>\n</div>\n</header>\n<!-- /header -->')
+            f'<nav class="site-nav" aria-label="メインメニュー">\n{nav}\n</nav>\n</div>\n'
+            f'<nav class="choir-bar" aria-label="ホーム合唱団">\n<div class="wrap">\n<span class="choir-bar-label">ホーム合唱団</span>\n{choir_nav}\n</div>\n</nav>\n'
+            f'</header>\n<!-- /header -->')
 
 
 def footer(base):

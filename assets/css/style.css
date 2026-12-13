@@ -151,3 +151,32 @@ a.card:hover { outline: 2px solid var(--accent); }
 .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
 @media (max-width: 860px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 640px) { .grid-3, .grid-4 { grid-template-columns: 1fr; } }
+
+/* 2段目のメニュー（ホーム合唱団） */
+.choir-bar { background: var(--night); }
+.site-header .choir-bar .wrap { justify-content: flex-start; }
+.choir-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px; padding-top: 10px; padding-bottom: 10px; }
+.choir-bar-label { font-size: 12px; letter-spacing: 0.15em; color: var(--night-label); }
+.choir-bar a { font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: 0.06em; color: #FFFFFF; text-decoration: none; padding: 8px 0; }
+.choir-bar a:hover, .choir-bar a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
+@media (max-width: 640px) {
+  .choir-bar .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
+  .choir-bar-label { grid-column: 1 / -1; padding-top: 2px; }
+  .choir-bar a { font-size: 15px; }
+}
+
+/* 写真の置き場所 */
+.photo { margin: 0; display: flex; flex-direction: column; gap: 6px; }
+.photo-box { width: 100%; aspect-ratio: 3 / 2; background: #D6D1C5; color: #4A4843; display: flex; align-items: center; justify-content: center; text-align: center; padding: 12px; font-size: 14px; overflow: hidden; }
+.photo-box img { width: 100%; height: 100%; object-fit: cover; }
+.photo-wide .photo-box { aspect-ratio: 21 / 9; }
+.photo-port .photo-box { aspect-ratio: 4 / 5; }
+.photo figcaption { font-size: 11px; color: var(--ink-3); }
+.bg-night .photo-box { background: #343B50; color: var(--night-ink-2); }
+.bg-night .photo figcaption { color: var(--night-label); }
+.photo-band { padding-bottom: 56px; }
+.grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+@media (max-width: 640px) {
+  .grid-2 { grid-template-columns: 1fr; }
+  .photo-wide .photo-box { aspect-ratio: 3 / 2; }
+}
