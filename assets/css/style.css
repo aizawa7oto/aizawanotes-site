@@ -197,15 +197,18 @@ a.card:hover { outline: 2px solid var(--accent); }
 }
 
 /* 写真の右上に縦に並べるボタン（#合唱すごいぜ／#合唱やろうぜ） */
-.hero-campaign { position: absolute; top: 40px; right: 40px; display: flex; flex-direction: column; gap: 10px; width: 280px; z-index: 1; }
-.hero-campaign a { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 0 12px; padding: 12px 18px; background: rgba(20, 24, 36, 0.6); border: 1px solid rgba(255, 255, 255, 0.55); color: #FFFFFF; text-decoration: none; backdrop-filter: blur(3px); }
+.hero-campaign { position: absolute; top: 24px; right: 24px; display: flex; flex-direction: column; align-items: flex-end; gap: 6px; z-index: 1; }
+.hero-campaign a { display: inline-flex; align-items: center; gap: 6px; padding: 4px 10px; background: rgba(20, 24, 36, 0.6); border: 1px solid rgba(255, 255, 255, 0.4); color: #FFFFFF; text-decoration: none; }
 .hero-campaign a:hover { background: rgba(20, 24, 36, 0.85); border-color: #FFFFFF; }
-.hero-campaign .tag { grid-column: 1; font-size: 18px; font-weight: 700; letter-spacing: 0.06em; }
-.hero-campaign .sub { grid-column: 1; font-size: 12px; color: #E3DCD2; letter-spacing: 0.04em; }
-.hero-campaign .go { grid-column: 2; grid-row: 1 / span 2; font-size: 16px; }
+.hero-campaign .tag { font-size: 13px; font-weight: 700; letter-spacing: 0.06em; }
+.hero-campaign .go { font-size: 12px; }
 @media (max-width: 640px) {
-  .hero-campaign { top: 16px; right: 16px; width: auto; gap: 8px; }
-  .hero-campaign a { padding: 8px 12px; }
-  .hero-campaign .tag { font-size: 15px; }
-  .hero-campaign .sub { display: none; }
+  .hero-campaign { top: 14px; right: 14px; }
+  .hero-campaign .tag { font-size: 12px; }
 }
+
+/* SNS のロゴのリンク */
+.sns-icons { display: flex; gap: 12px; }
+.sns-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--ink-2); }
+.sns-icon svg { width: 24px; height: 24px; }
+.sns-icon:hover { color: var(--accent); }
