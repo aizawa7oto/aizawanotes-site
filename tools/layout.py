@@ -19,6 +19,7 @@ NAV = [
     ("requests/index.html", "ご依頼について"),
     ("seminar/index.html", "セミナー"),
     ("lesson/index.html", "レッスン"),
+    ("schedule/index.html", "出演予定"),
     ("news/index.html", "お知らせ"),
     ("contact/index.html", "お問い合わせ"),
 ]

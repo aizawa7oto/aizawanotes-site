@@ -212,3 +212,9 @@ a.card:hover { outline: 2px solid var(--accent); }
 .sns-icon { display: inline-flex; align-items: center; justify-content: center; width: 44px; height: 44px; color: var(--ink-2); }
 .sns-icon svg { width: 24px; height: 24px; }
 .sns-icon:hover { color: var(--accent); }
+
+/* 出演予定 */
+.schedule .body { display: flex; flex-direction: column; gap: 2px; }
+.schedule-title { font-weight: 700; }
+.schedule-meta { font-size: 14px; color: var(--ink-3); }
+.list-rows > [hidden], .schedule-empty[hidden] { display: none; }
