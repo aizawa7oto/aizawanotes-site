@@ -195,3 +195,12 @@ a.card:hover { outline: 2px solid var(--accent); }
   .sugoize-link { padding: 14px 0; }
   .sugoize-link + .sugoize-link { padding-left: 0; border-left: 0; border-top: 1px solid var(--night-line); }
 }
+
+/* 写真の下端に重ねるときの帯（半透明） */
+.hero .hero-campaign { position: relative; background: rgba(20, 24, 36, 0.72); backdrop-filter: blur(2px); }
+.hero .credit { bottom: auto; top: 10px; }
+.hero .hero-campaign .wrap { display: grid; min-height: 0; padding-top: 0; padding-bottom: 0; }
+.hero .hero-campaign .sugoize-link + .sugoize-link { border-left-color: rgba(255, 255, 255, 0.2); }
+@media (max-width: 860px) {
+  .hero .hero-campaign .sugoize-link + .sugoize-link { border-top-color: rgba(255, 255, 255, 0.2); }
+}
