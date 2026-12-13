@@ -35,8 +35,6 @@ FOOTER_LINKS = [
     ("profile-kit/index.html", "プロフィール資料（主催者の方へ）"),
     ("en/index.html", "English"),
     (STORE, "オフィシャルストア"),
-    ("https://jcanet.or.jp/news/chorus_pr.htm", "#合唱すごいぜ（全日本合唱連盟）"),
-    ("https://x.com/letschorus_jca", "#合唱やろうぜ（X）"),
     ("legal/tokushoho.html", "特定商取引法に基づく表記"),
     ("legal/privacy.html", "プライバシーポリシー"),
     ("legal/terms.html", "利用規約"),
