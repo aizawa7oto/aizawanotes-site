@@ -181,15 +181,18 @@ a.card:hover { outline: 2px solid var(--accent); }
   .photo-wide .photo-box { aspect-ratio: 3 / 2; }
 }
 
-/* #合唱すごいぜ（全日本合唱連盟へのバナー） */
+/* #合唱すごいぜ／#合唱やろうぜ（全日本合唱連盟のキャンペーン） */
 .sugoize { background: var(--accent); }
-.sugoize-link { display: grid; grid-template-columns: 1fr auto; align-items: center; gap: 8px 32px; padding-top: 56px; padding-bottom: 56px; color: #FFFFFF; text-decoration: none; }
-.sugoize-tag { grid-column: 1; font-size: 56px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.2; }
-.sugoize-sub { grid-column: 1; font-size: 16px; color: var(--night-label); letter-spacing: 0.06em; }
-.sugoize-go { grid-column: 2; grid-row: 1 / span 2; display: inline-flex; align-items: center; gap: 8px; min-height: 48px; padding: 0 24px; border: 1px solid #FFFFFF; font-size: 15px; }
+.sugoize-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 0; padding-top: 0; padding-bottom: 0; }
+.sugoize-link { display: flex; flex-direction: column; align-items: flex-start; gap: 12px; padding: 56px 40px 56px 0; color: #FFFFFF; text-decoration: none; }
+.sugoize-link + .sugoize-link { padding-left: 40px; border-left: 1px solid rgba(255,255,255,0.25); }
+.sugoize-tag { font-size: 48px; font-weight: 700; letter-spacing: 0.04em; line-height: 1.2; }
+.sugoize-sub { font-size: 15px; color: var(--night-label); letter-spacing: 0.04em; line-height: 1.8; }
+.sugoize-go { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 20px; margin-top: 8px; border: 1px solid #FFFFFF; font-size: 14px; }
 .sugoize-link:hover .sugoize-go { background: #FFFFFF; color: var(--accent); }
-@media (max-width: 640px) {
-  .sugoize-link { grid-template-columns: 1fr; padding-top: 40px; padding-bottom: 40px; }
+@media (max-width: 860px) {
+  .sugoize-grid { grid-template-columns: 1fr; }
+  .sugoize-link { padding: 40px 0; }
+  .sugoize-link + .sugoize-link { padding-left: 0; border-left: 0; border-top: 1px solid rgba(255,255,255,0.25); }
   .sugoize-tag { font-size: 36px; }
-  .sugoize-go { grid-column: 1; grid-row: auto; justify-self: start; margin-top: 12px; }
 }
