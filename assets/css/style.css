@@ -1,0 +1,153 @@
+/* アイザワノーツ 公式サイト 共通スタイル */
+:root {
+  --ground: #F7F5F0;
+  --paper: #FFFFFF;
+  --sand: #E9E5DC;
+  --ink: #1F1E1B;
+  --ink-2: #3D3B37;
+  --ink-3: #5C5A55;
+  --line: #D9D4C8;
+  --accent: #2E3A5C;
+  --accent-dark: #1A2238;
+  --night: #1F2433;
+  --night-line: #3A4157;
+  --night-ink: #F2F0EA;
+  --night-ink-2: #D6D3CB;
+  --night-label: #B8C2DE;
+  --youtube: #B3261E;
+  --serif: 'Noto Serif JP', serif;
+  --sans: 'Noto Sans JP', sans-serif;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; background: var(--ground); color: var(--ink); font-family: var(--sans); font-size: 16px; line-height: 1.8; }
+img { max-width: 100%; height: auto; }
+a { color: var(--accent); }
+a:hover { color: var(--accent-dark); }
+h1, h2, h3, p, ul, ol, dl { margin: 0; }
+
+.wrap { max-width: 1120px; margin: 0 auto; padding: 0 32px; }
+.wrap-narrow { max-width: 880px; margin: 0 auto; padding: 0 32px; }
+.section { padding: 96px 0; }
+.section-sm { padding: 64px 0; }
+.bg-paper { background: var(--paper); }
+.bg-sand { background: var(--sand); }
+.bg-night { background: var(--night); color: var(--night-ink); }
+.stack { display: flex; flex-direction: column; gap: 24px; }
+.stack-lg { display: flex; flex-direction: column; gap: 40px; }
+.stack-sm { display: flex; flex-direction: column; gap: 12px; }
+.row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+.grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px; }
+.grid-wide { display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 32px; }
+
+.eyebrow { font-size: 13px; letter-spacing: 0.2em; color: var(--accent); }
+.bg-night .eyebrow { color: var(--night-label); }
+.title { font-family: var(--serif); font-size: 32px; font-weight: 600; line-height: 1.5; }
+.title-page { font-family: var(--serif); font-size: 40px; font-weight: 600; line-height: 1.4; }
+.lead { font-family: var(--serif); font-size: 20px; line-height: 1.7; }
+.muted { color: var(--ink-2); }
+.small { font-size: 14px; color: var(--ink-3); }
+.bg-night .muted, .bg-night .small { color: var(--night-ink-2); }
+.subhead { font-size: 14px; letter-spacing: 0.15em; color: var(--accent); font-weight: 500; }
+.bg-night .subhead { color: var(--night-label); }
+.measure { max-width: 760px; }
+
+/* ボタン */
+.btn { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 28px; background: var(--accent); color: #FFFFFF; text-decoration: none; font-size: 15px; }
+.btn:hover { background: var(--accent-dark); color: #FFFFFF; }
+.btn-line { background: transparent; color: var(--accent); border: 1px solid var(--accent); }
+.btn-line:hover { background: var(--accent); color: #FFFFFF; }
+.btn-light { background: var(--night-ink); color: var(--night); }
+.btn-light:hover { background: #FFFFFF; color: var(--night); }
+.btn-youtube { background: var(--youtube); }
+.btn-youtube:hover { background: #8E1E18; }
+.chip { display: inline-flex; align-items: center; min-height: 44px; padding: 0 20px; border: 1px solid #C9C4B8; text-decoration: none; font-size: 14px; color: var(--ink); background: transparent; }
+.chip:hover { border-color: var(--accent); color: var(--accent); }
+
+/* ヘッダー */
+.site-header { background: var(--ground); border-bottom: 1px solid var(--line); }
+.site-header .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px 24px; padding-top: 16px; padding-bottom: 16px; }
+.site-logo { display: inline-flex; align-items: center; min-height: 44px; }
+.site-logo img { height: 40px; width: auto; display: block; }
+.site-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 20px; font-size: 14px; letter-spacing: 0.04em; }
+.site-nav a { text-decoration: none; color: var(--ink); padding: 8px 0; }
+.site-nav a:hover, .site-nav a[aria-current="page"] { color: var(--accent); text-decoration: underline; text-underline-offset: 6px; }
+.site-nav .nav-store { display: inline-flex; align-items: center; gap: 8px; min-height: 44px; padding: 0 18px; background: var(--accent); color: #FFFFFF; text-decoration: none; }
+.site-nav .nav-store:hover { background: var(--accent-dark); color: #FFFFFF; text-decoration: none; }
+
+/* トップの写真 */
+.hero { position: relative; overflow: hidden; background: #3A2214; color: #F7F2EA; }
+.hero > img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 70% 35%; }
+.hero .wrap { position: relative; padding-top: 128px; padding-bottom: 104px; min-height: 560px; display: flex; flex-direction: column; justify-content: center; }
+.hero-text { max-width: 460px; display: flex; flex-direction: column; gap: 20px; }
+.hero h1 { font-family: var(--serif); font-size: 56px; font-weight: 600; line-height: 1.3; letter-spacing: 0.06em; color: #FFFFFF; }
+.hero .eyebrow { color: #E8C9A8; font-size: 14px; }
+.hero .btn { background: #F7F2EA; color: #2A1A10; }
+.hero .btn-line { background: transparent; color: #F7F2EA; border-color: #F7F2EA; }
+.hero .credit { position: absolute; right: 16px; bottom: 10px; font-size: 11px; color: #EADFD2; }
+
+/* ページの見出し */
+.page-head { padding: 72px 0 48px; }
+.page-head .wrap { display: flex; flex-direction: column; gap: 12px; }
+
+/* カード */
+.card { background: var(--paper); padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.bg-paper .card { background: var(--ground); }
+.card-line { border: 1px solid var(--line); padding: 28px; display: flex; flex-direction: column; gap: 10px; }
+.bg-night .card-line { border-color: var(--night-line); }
+.card h3, .card-line h3 { font-size: 18px; }
+.card p, .card-line p { font-size: 15px; color: var(--ink-2); }
+.bg-night .card-line p { color: var(--night-ink-2); }
+a.card { text-decoration: none; color: var(--ink); }
+a.card:hover { outline: 2px solid var(--accent); }
+.card .more { font-size: 14px; color: var(--accent); }
+
+/* 実績などの一覧 */
+.list-rows { display: flex; flex-direction: column; }
+.list-rows > * { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 18px 0; border-top: 1px solid var(--line); text-decoration: none; color: inherit; }
+.list-rows > *:last-child { border-bottom: 1px solid var(--line); }
+.bg-night .list-rows > * { border-color: var(--night-line); }
+.list-rows .label { flex: 0 0 120px; font-size: 13px; color: var(--ink-3); }
+.bg-night .list-rows .label { color: var(--night-label); }
+.list-rows .body { flex: 1 1 360px; }
+
+/* 動画の枠 */
+.video { width: 100%; aspect-ratio: 16 / 9; background: #D6D1C5; display: flex; align-items: center; justify-content: center; color: #4A4843; font-size: 14px; }
+.video iframe { width: 100%; height: 100%; border: 0; }
+
+/* 表（会社概要など） */
+.table { display: grid; grid-template-columns: minmax(96px, 160px) minmax(0, 1fr); font-size: 15px; }
+.table dt, .table dd { margin: 0; padding: 14px 0; border-top: 1px solid var(--line); }
+.table dt { color: var(--ink-3); }
+.table dt:nth-last-of-type(1), .table dd:last-of-type { border-bottom: 1px solid var(--line); }
+
+/* 文章（規約など） */
+.prose { display: flex; flex-direction: column; gap: 16px; font-size: 15px; }
+.prose h2 { font-size: 18px; margin-top: 16px; }
+.prose ul, .prose ol { padding-left: 1.4em; }
+
+.mail { font-family: var(--serif); font-size: 26px; letter-spacing: 0.04em; }
+.copy-box { background: var(--paper); border: 1px solid var(--line); padding: 24px; font-size: 15px; white-space: pre-line; }
+
+/* フッター */
+.site-footer { background: var(--ink); color: #CFCBC2; font-size: 13px; }
+.site-footer .wrap { padding-top: 48px; padding-bottom: 48px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px; }
+.site-footer img { height: 36px; width: auto; display: block; margin-bottom: 12px; }
+.site-footer nav { display: flex; flex-wrap: wrap; gap: 8px 24px; align-items: flex-start; }
+.site-footer a { color: #CFCBC2; }
+.site-footer a:hover { color: #FFFFFF; }
+
+@media (max-width: 640px) {
+  .wrap, .wrap-narrow { padding: 0 20px; }
+  .section { padding: 64px 0; }
+  .hero h1 { font-size: 44px; }
+  .hero .wrap { padding-top: 280px; padding-bottom: 72px; }
+  .hero > img { object-position: 80% 20%; }
+  .title-page { font-size: 32px; }
+  .title { font-size: 26px; }
+}
+
+.grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; }
+@media (max-width: 860px) { .grid-4 { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 640px) { .grid-3, .grid-4 { grid-template-columns: 1fr; } }
