@@ -44,7 +44,7 @@ h1, h2, h3, p, ul, ol, dl { margin: 0; }
 .bg-night .eyebrow { color: var(--night-label); }
 .title { font-family: var(--serif); font-size: 32px; font-weight: 600; line-height: 1.5; }
 .title-page { font-family: var(--serif); font-size: 40px; font-weight: 600; line-height: 1.4; }
-.lead { font-family: var(--serif); font-size: 20px; line-height: 1.7; }
+.lead { font-size: 20px; line-height: 1.7; }
 .muted { color: var(--ink-2); }
 .small { font-size: 14px; color: var(--ink-3); }
 .bg-night .muted, .bg-night .small { color: var(--night-ink-2); }
@@ -157,7 +157,7 @@ a.card:hover { outline: 2px solid var(--accent); }
 .site-header .choir-bar .wrap { justify-content: flex-start; }
 .choir-bar .wrap { display: flex; flex-wrap: wrap; align-items: center; gap: 4px 36px; padding-top: 10px; padding-bottom: 10px; }
 .choir-bar-label { font-size: 12px; letter-spacing: 0.15em; color: var(--night-label); }
-.choir-bar a { font-family: var(--serif); font-size: 17px; font-weight: 600; letter-spacing: 0.06em; color: #FFFFFF; text-decoration: none; padding: 8px 0; }
+.choir-bar a { font-size: 16px; font-weight: 500; letter-spacing: 0.06em; color: #FFFFFF; text-decoration: none; padding: 8px 0; }
 .choir-bar a:hover, .choir-bar a[aria-current="page"] { text-decoration: underline; text-underline-offset: 6px; }
 @media (max-width: 640px) {
   .choir-bar .wrap { display: grid; grid-template-columns: 1fr 1fr; gap: 0 16px; }
