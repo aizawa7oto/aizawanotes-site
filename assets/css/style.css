@@ -219,3 +219,4 @@ a.card:hover { outline: 2px solid var(--accent); }
 .schedule-meta { font-size: 14px; color: var(--ink-3); }
 .list-rows > [hidden], .schedule-empty[hidden] { display: none; }
 h2.eyebrow { font-weight: 500; }
+#profile { padding-top: 56px; }
