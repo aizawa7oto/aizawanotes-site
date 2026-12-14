@@ -14,14 +14,13 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # (ファイル, メニューの名前)。トップからの相対パスで書く
 NAV = [
+    ("news/index.html", "お知らせ"),
+    ("schedule/index.html", "出演予定"),
     ("media/index.html", "メディア・制作"),
     ("performance/index.html", "演奏・レコーディング"),
-    ("requests/index.html", "ご依頼について"),
     ("seminar/index.html", "セミナー"),
     ("lesson/index.html", "レッスン"),
-    ("schedule/index.html", "出演予定"),
-    ("news/index.html", "お知らせ"),
-    ("contact/index.html", "お問い合わせ"),
+    ("contact/index.html", "お問い合わせ・ご依頼"),
 ]
 STORE = "https://aizawanotes.shop/"
 
