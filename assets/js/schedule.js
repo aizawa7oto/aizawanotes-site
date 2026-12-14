@@ -16,3 +16,23 @@
     if (empty) empty.hidden = shown > 0;
   });
 })();
+
+// チラシ：サムネイルを押すと、ページの上に大きく表示する（閉じるのは×・背景・Esc）
+(function () {
+  var links = document.querySelectorAll('a.flyer');
+  if (!links.length || typeof HTMLDialogElement === 'undefined') return;
+  var dlg = document.createElement('dialog');
+  dlg.className = 'flyer-dialog';
+  dlg.innerHTML = '<button type="button" class="flyer-close" aria-label="閉じる">×</button><img alt="">';
+  document.body.appendChild(dlg);
+  var img = dlg.querySelector('img');
+  dlg.addEventListener('click', function (e) { if (e.target !== img) dlg.close(); });
+  links.forEach(function (a) {
+    a.addEventListener('click', function (e) {
+      e.preventDefault();
+      img.src = a.getAttribute('href');
+      img.alt = (a.querySelector('img') || {}).alt || '';
+      dlg.showModal();
+    });
+  });
+})();
