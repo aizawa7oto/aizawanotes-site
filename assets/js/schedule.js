@@ -1,4 +1,4 @@
-// 出演予定：日付が過ぎたものを隠す。data-limit があれば、その件数だけ見せる。
+// 出演予定：日付が過ぎたものを隠す。data-limit があれば、その件数だけ見せる。data-added から2週間は NEW を付ける。
 // 予定は schedule/index.html と index.html（トップ）に、近い順に書く。
 (function () {
   var now = new Date();
@@ -11,6 +11,16 @@
       var keep = d >= today && (!limit || shown < limit);
       item.hidden = !keep;
       if (keep) shown++;
+    });
+    // 新しく載せた行（data-added="YYYY-MM-DD"）には、載せた日から2週間 NEW を付ける
+    list.querySelectorAll('[data-added]').forEach(function (item) {
+      var a = item.getAttribute('data-added').split('-');
+      var added = new Date(+a[0], +a[1] - 1, +a[2]);
+      var days = (new Date(now.getFullYear(), now.getMonth(), now.getDate()) - added) / 86400000;
+      var title = item.querySelector('.schedule-title');
+      if (days >= 0 && days < 14 && title && !title.querySelector('.new-mark')) {
+        title.insertAdjacentHTML('afterbegin', '<span class="new-mark">NEW</span>');
+      }
     });
     var empty = list.parentNode.querySelector('.schedule-empty');
     if (empty) empty.hidden = shown > 0;

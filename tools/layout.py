@@ -14,8 +14,7 @@ ROOT = pathlib.Path(__file__).resolve().parent.parent
 
 # (ファイル, メニューの名前)。トップからの相対パスで書く
 NAV = [
-    ("news/index.html", "お知らせ"),
-    ("schedule/index.html", "出演予定"),
+    ("schedule/index.html", "出演・お知らせ"),
     ("media/index.html", "メディア・制作"),
     ("performance/index.html", "演奏・レコーディング"),
     ("seminar/index.html", "セミナー"),
