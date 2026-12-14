@@ -231,3 +231,5 @@ h2.eyebrow { font-weight: 500; }
 .flyer-close { position: absolute; top: -40px; right: 0; width: 36px; height: 36px; border: 0; background: transparent; color: #FFFFFF; font-size: 28px; line-height: 1; cursor: pointer; }
 .schedule .flyer-wide { flex: 0 0 150px; }
 .schedule .flyer-wide img { width: 150px; }
+/* お問い合わせ・ご依頼のボタン（ストアと同じ形。ページを開いているときは下線なし） */
+.site-nav .nav-contact[aria-current="page"] { color: #FFFFFF; text-decoration: none; background: var(--accent-dark); }
