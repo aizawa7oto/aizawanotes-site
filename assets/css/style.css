@@ -239,3 +239,10 @@ h2.eyebrow { font-weight: 500; }
 .site-nav .nav-contact[aria-current="page"] { background: var(--accent); color: #FFFFFF; }
 /* 過去の出演 */
 .history-year { font-size: 18px; font-weight: 700; padding-top: 16px; }
+
+/* 出演・お知らせ：NEW マーク、チケットのボタン、トップの小見出し */
+.new-mark { display: inline-block; margin-right: 8px; padding: 1px 7px; border-radius: 3px; background: #B5452F; color: #FFFFFF; font-size: 11px; font-weight: 700; letter-spacing: 0.08em; line-height: 1.6; vertical-align: 2px; }
+.schedule .ticket { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; padding: 4px 14px; border: 1.5px solid var(--accent); border-radius: 999px; background: var(--accent); color: #FFFFFF; font-size: 13px; font-weight: 500; text-decoration: none; }
+.schedule .ticket::after { content: "→"; }
+.schedule .ticket:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #FFFFFF; }
+.list-head { margin-top: 32px; font-size: 18px; font-weight: 700; }
