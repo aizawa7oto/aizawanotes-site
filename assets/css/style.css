@@ -220,3 +220,12 @@ a.card:hover { outline: 2px solid var(--accent); }
 .list-rows > [hidden], .schedule-empty[hidden] { display: none; }
 h2.eyebrow { font-weight: 500; }
 #profile { padding-top: 56px; }
+
+/* 出演予定のチラシ（サムネイルと拡大表示） */
+.schedule .flyer { flex: 0 0 64px; order: 3; align-self: flex-start; display: block; border: 1px solid var(--line); line-height: 0; }
+.schedule .flyer img { width: 64px; height: auto; }
+.schedule .flyer:hover { border-color: var(--accent); }
+.flyer-dialog { padding: 0; border: 0; background: transparent; max-width: 94vw; max-height: 94vh; overflow: visible; }
+.flyer-dialog::backdrop { background: rgba(20, 22, 30, 0.82); }
+.flyer-dialog img { display: block; max-width: 94vw; max-height: 90vh; width: auto; height: auto; box-shadow: 0 8px 40px rgba(0, 0, 0, 0.4); }
+.flyer-close { position: absolute; top: -40px; right: 0; width: 36px; height: 36px; border: 0; background: transparent; color: #FFFFFF; font-size: 28px; line-height: 1; cursor: pointer; }
