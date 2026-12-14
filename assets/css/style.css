@@ -246,3 +246,4 @@ h2.eyebrow { font-weight: 500; }
 .schedule .ticket::after { content: "→"; }
 .schedule .ticket:hover { background: var(--accent-dark); border-color: var(--accent-dark); color: #FFFFFF; }
 .list-head { margin-top: 32px; font-size: 18px; font-weight: 700; }
+.title-note { font-size: 0.55em; font-weight: 500; color: var(--ink-3); margin-left: 4px; }
