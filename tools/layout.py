@@ -20,8 +20,9 @@ NAV = [
     ("performance/index.html", "演奏・レコーディング"),
     ("seminar/index.html", "セミナー"),
     ("lesson/index.html", "レッスン"),
-    ("contact/index.html", "お問い合わせ・ご依頼"),
+    # お問い合わせ・ご依頼は、下の CONTACT でボタンにする
 ]
+CONTACT = ("contact/index.html", "お問い合わせ・ご依頼")
 STORE = "https://aizawanotes.shop/"
 
 # 下の段（ホーム合唱団）。会社にとってもいちばん大事な活動なので、直接飛べるようにする
@@ -40,6 +41,11 @@ FOOTER_LINKS = [
     ("legal/terms.html", "利用規約"),
 ]
 
+MAIL = ('<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" '
+        'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
+        '<rect x="3" y="5.5" width="18" height="13" rx="1.5"></rect>'
+        '<path d="M3.5 6.5l8.5 6.5 8.5-6.5"></path></svg>')
+
 BAG = ('<svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" '
        'stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">'
        '<path d="M5 8h14l-1.2 11.2a1 1 0 0 1-1 .8H7.2a1 1 0 0 1-1-.8L5 8z"></path>'
@@ -55,6 +61,9 @@ def header(base, current):
     for path, name in NAV:
         cur = ' aria-current="page"' if path == current else ""
         items.append(f'<a href="{href(base, path)}"{cur}>{name}</a>')
+    cpath, cname = CONTACT
+    cur = ' aria-current="page"' if cpath == current else ""
+    items.append(f'<a class="nav-store nav-contact" href="{href(base, cpath)}"{cur}>{MAIL}{cname}</a>')
     items.append(f'<a class="nav-store" href="{STORE}">{BAG}オフィシャルストア</a>')
     nav = "\n".join(items)
     choirs = []
