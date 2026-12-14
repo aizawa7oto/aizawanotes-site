@@ -33,5 +33,6 @@ HTML と CSS だけの静的サイトで、更新はすべて Claude が行い�
   - オフィシャルストアでチケットを買えるものは、直人か美紀が都度教えてくれる。その行の `schedule-meta` のすぐあとに `<a class="ticket" href="商品ページのURL（なければ https://aizawanotes.shop/）">チケットを買う</a>` を入れる（トップと一覧の両方）。
   - 日付が過ぎたものは `assets/js/schedule.js` が自動で隠す。そのうえで、週次リマインドのとき（またはその都度）、過ぎた予定を出演予定（`schedule/index.html` とトップ）から消し、`schedule/history/index.html`（過去の主な出演、2027年〜）へ移して残す。年ごとの見出しの下に新しい順。移すときは `data-date`・`data-added` と「チケットを買う」ボタンを外す。
 - お知らせにも、チラシなどの画像があればサムネイル（押すと拡大）を添えてよい。書き方は出演予定と同じ（`news-list` の行の最後に `<a class="flyer">`）。一覧のページとトップの両方。
+- トップの「YouTube 最新動画」は自動。GitHub Actions（`.github/workflows/youtube.yml`、毎日 6:17）が `tools/youtube.py` を動かし、チャンネルの RSS から最新の動画（ショートを除く）6本のサムネイルとタイトルを `index.html` の `<!-- youtube -->…<!-- /youtube -->` に書き、サムネイルを `assets/img/youtube/` に置いて `main` にコミットする。ここは手で書き換えない。
 - 確認は手元で `python3 -m http.server` を立てて、パソコン幅とスマホ幅で見る。
 - 作業が終わったら、コミット → プッシュ → プルリクエスト → `main` へのマージまで行う。
