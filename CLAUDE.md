@@ -16,7 +16,7 @@ HTML と CSS だけの静的サイトで、更新はすべて Claude が行い�
 
 - 各ページは `フォルダ/index.html`。リンクは相対パスで、`index.html` まで書く。
 - 共通のヘッダーとフッターは `tools/layout.py` が持っていて、各ページの `<!-- header -->…<!-- /header -->` と `<!-- footer -->…<!-- /footer -->` の間を書き換える。メニューを変えたら `python3 tools/layout.py` を実行する。
-- 見た目は `assets/css/style.css` だけ。画像は `assets/img/`（トップ写真は ©Studio Symgraph。クレジットを消さない）。
+- 見た目は `assets/css/style.css` だけ。画像は `assets/img/`（トップ写真は ©Studio Symgraph。クレジットを消さない）。トップの写真は、同じ本番の時間差の4枚を組んだコラージュ（`hero-collage.jpg`、スマホは `hero-collage-sp.jpg`）。前の1枚（`hero.jpg`）は控えとして残している。講座や合唱団の指導の写真は、トップではなくそれぞれのページに置く。
 - 「［ ］」で囲んだところは、まだ決まっていない仮の文字。公開前にすべて埋める。
 
 ## 更新の流れ
