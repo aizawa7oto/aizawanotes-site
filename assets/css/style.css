@@ -276,3 +276,14 @@ h2.eyebrow { font-weight: 500; }
 .label-sm { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
 @media (max-width: 860px) { .album { columns: 2; column-gap: 16px; } .album-item { margin-bottom: 20px; padding: 6px 6px 8px; } }
 @media (min-width: 861px) and (max-width: 1120px) { .site-nav { gap: 4px 14px; letter-spacing: 0.02em; } .site-nav .nav-store, .site-nav .nav-contact { padding: 0 14px; } }
+/* トップ：著書の宣伝 */
+.book-band { background: var(--night); color: var(--night-ink); padding: 56px 0; }
+.book-grid { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); gap: 40px; align-items: center; }
+.book-photo { margin: 0; position: relative; padding: 0 0 24px 0; }
+.book-photo .book-stack { width: 78%; margin-left: auto; opacity: .9; }
+.book-photo .book-cover { position: absolute; left: 0; bottom: 0; width: 38%; box-shadow: 0 12px 30px rgba(0,0,0,.45); z-index: 1; }
+.book-photo img { display: block; width: 100%; height: auto; border-radius: 2px; }
+.book-badge { display: inline-block; align-self: flex-start; background: #C9707A; color: #FFFFFF; font-weight: 700; font-size: 14px; letter-spacing: 0.12em; padding: 4px 14px; border-radius: 999px; }
+.book-title { font-family: var(--serif); font-size: 34px; line-height: 1.4; margin: 0; color: #FFFFFF; }
+.book-sub { font-family: var(--serif); font-size: 18px; color: var(--night-ink-2); }
+@media (max-width: 760px) { .book-grid { grid-template-columns: 1fr; gap: 24px; } .book-title { font-size: 26px; } .book-band { padding: 40px 0; } }
