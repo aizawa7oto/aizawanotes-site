@@ -18,7 +18,7 @@ NAV = [
     ("media/index.html", "メディア・制作"),
     ("performance/index.html", "演奏・レコーディング"),
     ("seminar/index.html", "セミナー"),
-    ("lesson/index.html", "レッスン"),
+    ("lesson/index.html", "個人レッスン"),
     # お問い合わせ・ご依頼は、下の CONTACT でボタンにする
 ]
 CONTACT = ("contact/index.html", "お問い合わせ・ご依頼")
