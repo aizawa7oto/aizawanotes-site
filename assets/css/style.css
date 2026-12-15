@@ -112,6 +112,8 @@ a.card:hover { outline: 2px solid var(--accent); }
 .list-rows .label { flex: 0 0 120px; font-size: 13px; color: var(--ink-3); }
 .bg-night .list-rows .label { color: var(--night-label); }
 .list-rows .body { flex: 1 1 360px; }
+.list-compact > * { padding: 7px 0; gap: 2px 16px; font-size: 13.5px; line-height: 1.7; color: var(--ink-2); }
+.list-compact .label { flex-basis: 80px; font-size: 12px; }
 
 /* 動画の枠 */
 .video { width: 100%; aspect-ratio: 16 / 9; background: #D6D1C5; display: flex; align-items: center; justify-content: center; color: #4A4843; font-size: 14px; }
