@@ -300,3 +300,11 @@ h2.eyebrow { font-weight: 500; }
 /* 同じ年に複数あるときは1つずつ区切る */
 .list-compact .body .item { display: block; }
 .list-compact .body .item + .item { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; }
+/* 長い一覧は途中まで見せて、残りは「すべて見る」で開く */
+.more summary { list-style: none; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; margin-top: 12px; font-size: 13px; color: var(--accent); }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::after { content: "▼"; font-size: 10px; }
+.more[open] summary::after { content: "▲"; }
+.more .more-close, .more[open] .more-open { display: none; }
+.more[open] .more-close { display: inline; }
+.more[open] summary { margin-bottom: 12px; }
