@@ -313,3 +313,12 @@ h2.eyebrow { font-weight: 500; }
 .yumecan { --accent: #A3232C; --accent-dark: #7A1A21; --line: #D4D4D6; }
 .yumecan .list-rows .label { color: #4A4A4F; }
 .photo-box:has(img) { padding: 0; }
+
+/* 合唱団のページ：ロゴを団名の左に */
+.page-head .wrap.choir-head { flex-direction: row; align-items: center; gap: 28px; }
+.choir-logo { width: 132px; height: auto; flex-shrink: 0; }
+.choir-head-text { display: flex; flex-direction: column; gap: 12px; }
+@media (max-width: 640px) {
+  .page-head .wrap.choir-head { flex-direction: column; align-items: flex-start; gap: 16px; }
+  .choir-logo { width: 104px; }
+}
