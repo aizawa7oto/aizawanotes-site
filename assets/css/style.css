@@ -262,3 +262,16 @@ h2.eyebrow { font-weight: 500; }
 
 /* これまでのお知らせ（過去ログ）：本文は日付より少し大きい程度に */
 .news-archive .body { font-size: 14px; line-height: 1.8; }
+
+/* セミナーのアルバム */
+.album { columns: 3; column-gap: 28px; }
+.album-item { break-inside: avoid; margin: 0 0 32px; background: var(--paper); padding: 10px 10px 12px; border-top: 6px solid var(--accent); box-shadow: 0 6px 18px rgba(31,36,51,.12); transform: rotate(-1deg); transition: transform .2s; }
+.album-item:nth-child(4n+2) { border-top-color: #7A9A82; transform: rotate(1.2deg); }
+.album-item:nth-child(4n+3) { border-top-color: #C9707A; transform: rotate(-.6deg); }
+.album-item:nth-child(4n+4) { border-top-color: #D2A63C; transform: rotate(.8deg); }
+.album-item:hover { transform: rotate(0) scale(1.02); }
+.album-item img { display: block; width: 100%; height: auto; }
+.album-item figcaption { font-size: 13px; color: var(--ink-2); margin-top: 8px; line-height: 1.5; }
+.album-wrap { background: var(--sand); margin: 0 -24px; padding: 40px 24px; border-radius: 4px; }
+.label-sm { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
+@media (max-width: 860px) { .album { columns: 2; column-gap: 16px; } .album-item { margin-bottom: 20px; padding: 6px 6px 8px; } }
