@@ -309,8 +309,7 @@ h2.eyebrow { font-weight: 500; }
 .more[open] .more-close { display: inline; }
 .more[open] summary { margin-bottom: 12px; }
 
-/* ゆめ缶のページ：衣装の黒・グレー・赤と、ほんの少しのピンク */
+/* ゆめ缶のページ：衣装の黒・グレー・赤 */
 .yumecan { --accent: #A3232C; --accent-dark: #7A1A21; --line: #D4D4D6; }
-.yumecan .page-head { background: #F8EBEC; }
 .yumecan .list-rows .label { color: #4A4A4F; }
 .photo-box:has(img) { padding: 0; }
