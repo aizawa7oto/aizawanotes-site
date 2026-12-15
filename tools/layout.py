@@ -26,8 +26,8 @@ STORE = "https://aizawanotes.shop/"
 
 # 下の段（ホーム合唱団）。会社にとってもいちばん大事な活動なので、直接飛べるようにする
 CHOIRS = [
-    ("choirs/aikon/index.html", "あい混声合唱団"),
-    ("choirs/yumecan/index.html", "女声合唱団 ゆめの缶詰"),
+    ("aikon/index.html", "あい混声合唱団"),
+    ("yumecan/index.html", "女声合唱団 ゆめの缶詰"),
 ]
 
 FOOTER_LINKS = [
