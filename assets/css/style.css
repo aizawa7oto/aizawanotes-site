@@ -323,9 +323,9 @@ h2.eyebrow { font-weight: 500; }
   .choir-logo { width: 104px; }
 }
 
-/* 合唱団のページ：団のSNS（右寄せ。あい混は帯の紺、ゆめ缶はアクセントの色） */
+/* 合唱団のページ：団のSNS（右寄せ。あい混はストアのボタンの紺、ゆめ缶はアクセントの色） */
 .choir-sns { margin-left: auto; gap: 8px; }
-.choir-sns .sns-icon { width: 56px; height: 56px; color: var(--night); }
+.choir-sns .sns-icon { width: 56px; height: 56px; color: var(--accent); }
 .choir-sns .sns-icon svg { width: 34px; height: 34px; }
 .choir-sns .sns-icon:hover { color: var(--accent-dark); }
 .yumecan .choir-sns .sns-icon { color: var(--accent); }
