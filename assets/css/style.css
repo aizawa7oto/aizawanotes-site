@@ -275,3 +275,4 @@ h2.eyebrow { font-weight: 500; }
 .album-wrap { background: var(--sand); margin: 0 -24px; padding: 40px 24px; border-radius: 4px; }
 .label-sm { font-size: 13px; font-weight: 700; color: var(--accent); letter-spacing: .08em; }
 @media (max-width: 860px) { .album { columns: 2; column-gap: 16px; } .album-item { margin-bottom: 20px; padding: 6px 6px 8px; } }
+@media (min-width: 861px) and (max-width: 1120px) { .site-nav { gap: 4px 14px; letter-spacing: 0.02em; } .site-nav .nav-store, .site-nav .nav-contact { padding: 0 14px; } }
