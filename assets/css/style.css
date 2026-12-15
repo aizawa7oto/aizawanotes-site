@@ -297,3 +297,6 @@ h2.eyebrow { font-weight: 500; }
 .profile-sns { gap: 8px; }
 /* 本文の背景を白にするページ（あい混など） */
 .main-white { background: #FFFFFF; }
+/* 同じ年に複数あるときは1つずつ区切る */
+.list-compact .body .item { display: block; }
+.list-compact .body .item + .item { border-top: 1px dashed var(--line); margin-top: 6px; padding-top: 6px; }
