@@ -295,3 +295,5 @@ h2.eyebrow { font-weight: 500; }
 .profile-head { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
 .profile-head .eyebrow { margin: 0; }
 .profile-sns { gap: 8px; }
+/* 本文の背景を白にするページ（あい混など） */
+.main-white { background: #FFFFFF; }
