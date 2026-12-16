@@ -333,3 +333,8 @@ h2.eyebrow { font-weight: 500; }
 @media (max-width: 640px) {
   .choir-sns { margin-left: -6px; }
 }
+
+/* 作品のページ */
+.works-list .body { display: flex; flex-direction: column; gap: 4px; }
+.works-list .schedule-title { text-decoration: none; }
+.works-list .schedule-title:hover { text-decoration: underline; }
