@@ -357,3 +357,10 @@ h2.eyebrow { font-weight: 500; }
 @media (max-width: 640px) {
   .cover-strip { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
 }
+
+/* トップの写真：左（舞台の下手の黒）から右へ、だんだん明るくなるグラデーション */
+@media (min-width: 641px) {
+  .hero > picture { position: absolute; inset: 0; }
+  .hero > picture::after { content: ""; position: absolute; inset: 0; pointer-events: none;
+    background: linear-gradient(to right, rgba(0,0,0,.88) 0%, rgba(0,0,0,.72) 18%, rgba(0,0,0,.45) 38%, rgba(0,0,0,.18) 58%, rgba(0,0,0,0) 78%); }
+}
