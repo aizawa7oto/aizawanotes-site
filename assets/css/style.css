@@ -364,3 +364,5 @@ h2.eyebrow { font-weight: 500; }
   .hero > picture::after { content: ""; position: absolute; inset: 0; pointer-events: none;
     background: linear-gradient(to right, rgba(0,0,0,.88) 0%, rgba(0,0,0,.72) 18%, rgba(0,0,0,.45) 38%, rgba(0,0,0,.18) 58%, rgba(0,0,0,0) 78%); }
 }
+.work-cover { position: relative; }
+.work-cover .cover-badge { font-size: 10px; padding: 1px 6px; }
