@@ -338,3 +338,11 @@ h2.eyebrow { font-weight: 500; }
 .works-list .body { display: flex; flex-direction: column; gap: 4px; }
 .works-list .schedule-title { text-decoration: none; }
 .works-list .schedule-title:hover { text-decoration: underline; }
+.works-list > * { flex-wrap: nowrap; align-items: flex-start; gap: 20px; }
+.work-cover { flex: 0 0 84px; display: block; }
+.work-cover img { width: 84px; height: auto; display: block; border: 1px solid var(--line); background: #FFFFFF; }
+@media (max-width: 640px) {
+  .works-list > * { gap: 14px; }
+  .work-cover { flex-basis: 64px; }
+  .work-cover img { width: 64px; }
+}
