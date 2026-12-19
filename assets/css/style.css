@@ -370,3 +370,6 @@ h2.eyebrow { font-weight: 500; }
 .member-gate-row input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; font: inherit; border: 1px solid var(--line); background: #FFFFFF; }
 .member-gate-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
 .member-gate-msg { min-height: 1.5em; }
+.choir-sns { align-items: center; }
+.choir-sns .member-btn { min-height: 44px; padding: 0 18px; margin-left: 10px; font-size: 14px; white-space: nowrap; }
+@media (min-width: 641px) { .page-head .wrap.choir-head { flex-wrap: wrap; row-gap: 16px; } .choir-head-text .title-page { white-space: nowrap; } }
