@@ -366,3 +366,7 @@ h2.eyebrow { font-weight: 500; }
 }
 .work-cover { position: relative; }
 .work-cover .cover-badge { font-size: 10px; padding: 1px 6px; }
+.member-gate-row { display: flex; gap: 8px; }
+.member-gate-row input { flex: 1; min-width: 0; min-height: 48px; padding: 0 14px; font: inherit; border: 1px solid var(--line); background: #FFFFFF; }
+.member-gate-row input:focus { outline: 2px solid var(--accent); outline-offset: 1px; }
+.member-gate-msg { min-height: 1.5em; }
