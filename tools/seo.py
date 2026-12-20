@@ -57,7 +57,7 @@ COMPANY = {
     "name": "アイザワノーツ合同会社",
     "alternateName": "AizawaNotes, LLC",
     "url": SITE,
-    "logo": SITE + "assets/img/logo.png",
+    "logo": SITE + "assets/img/logo-square.png",
     "founder": {"@id": SITE + "#naoto"},
     "address": {"@type": "PostalAddress", "addressRegion": "東京都", "addressLocality": "杉並区", "addressCountry": "JP"},
 }
