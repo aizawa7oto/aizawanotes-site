@@ -91,6 +91,8 @@ def main():
         rel = page.relative_to(ROOT).as_posix()
         depth = rel.count("/")
         base = "../" * depth
+        if rel == "404.html":
+            base = "/"  # どの深さのアドレスでも表示されるので、サイトの最上位から書く
         text = page.read_text(encoding="utf-8")
         new = re.sub(r"<!-- header -->.*?<!-- /header -->", lambda m: header(base, rel), text, flags=re.S)
         new = re.sub(r"<!-- footer -->.*?<!-- /footer -->", lambda m: footer(base), new, flags=re.S)

@@ -16,6 +16,8 @@ HTML と CSS だけの静的サイトで、更新はすべて Claude が行い�
 
 - 各ページは `フォルダ/index.html`。リンクは相対パスで、`index.html` まで書く。
 - 共通のヘッダーとフッターは `tools/layout.py` が持っていて、各ページの `<!-- header -->…<!-- /header -->` と `<!-- footer -->…<!-- /footer -->` の間を書き換える。メニューを変えたら `python3 tools/layout.py` を実行する。
+- 検索エンジンと SNS 向けの設定（正式なアドレス、共有したときのタイトル・説明・写真、人物・会社・合唱団の情報、`sitemap.xml`・`robots.txt`）は `tools/seo.py` が持っていて、各ページの `<!-- seo -->…<!-- /seo -->` の間を書き換える。ページを足したとき、`<title>` や説明文（`<meta name="description">`）を変えたときは `python3 tools/seo.py` を実行する。共有用の写真は `assets/img/og/`（1200×630。クレジットを写真の中に入れている）。公開のアドレスが変わったら `tools/seo.py` の `SITE` を直す。
+- `404.html` は「ページが見つかりません」のページ。どの深さのアドレスでも出るので、リンクは `/` から始まる書き方（`layout.py` も自動でそうする）。
 - 見た目は `assets/css/style.css` だけ。画像は `assets/img/`（トップ写真は ©Studio Symgraph。クレジットを消さない）。トップの写真は、同じ本番の時間差の4枚を組んだコラージュ（`hero-collage.jpg`、スマホは `hero-collage-sp.jpg`）。前の1枚（`hero.jpg`）は控えとして残している。講座や合唱団の指導の写真は、トップではなくそれぞれのページに置く。
 - 「［ ］」で囲んだところは、まだ決まっていない仮の文字。公開前にすべて埋める。
 
