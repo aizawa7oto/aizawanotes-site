@@ -80,7 +80,7 @@ def header(base, current):
 def footer(base):
     links = "\n".join(f'<a href="{href(base, p)}">{n}</a>' for p, n in FOOTER_LINKS)
     return (f'<!-- footer -->\n<footer class="site-footer">\n<div class="wrap">\n<div>\n'
-            f'<img src="{base}assets/img/logo-white.png" alt="AizawaNotes" width="841" height="84">\n'
+            f'<img src="{base}assets/img/logo-mark-white.png" alt="AizawaNotes" width="289" height="84">\n'
             f'<p>アイザワノーツ合同会社</p>\n<p>© AizawaNotes, LLC</p>\n</div>\n'
             f'<nav aria-label="会社の情報">\n{links}\n</nav>\n</div>\n</footer>\n<!-- /footer -->')
 
