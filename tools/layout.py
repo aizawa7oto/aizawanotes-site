@@ -71,7 +71,7 @@ def header(base, current):
         choirs.append(f'<a href="{href(base, path)}"{cur}>{name}</a>')
     choir_nav = "\n".join(choirs)
     return (f'<!-- header -->\n<header class="site-header">\n<div class="wrap header-main">\n'
-            f'<a class="site-logo" href="{base}index.html"><img src="{base}assets/img/logo.png" alt="AizawaNotes アイザワノーツ" width="906" height="84"></a>\n'
+            f'<a class="site-logo" href="{base}index.html"><img src="{base}assets/img/logo.png" alt="AizawaNotes アイザワノーツ" width="841" height="84"></a>\n'
             f'<nav class="site-nav" aria-label="メインメニュー">\n{nav}\n</nav>\n</div>\n'
             f'<nav class="choir-bar" aria-label="ホーム合唱団">\n<div class="wrap">\n<span class="choir-bar-label">ホーム合唱団</span>\n{choir_nav}\n</div>\n</nav>\n'
             f'</header>\n<!-- /header -->')
@@ -80,7 +80,7 @@ def header(base, current):
 def footer(base):
     links = "\n".join(f'<a href="{href(base, p)}">{n}</a>' for p, n in FOOTER_LINKS)
     return (f'<!-- footer -->\n<footer class="site-footer">\n<div class="wrap">\n<div>\n'
-            f'<img src="{base}assets/img/logo-white.png" alt="AizawaNotes" width="906" height="84">\n'
+            f'<img src="{base}assets/img/logo-white.png" alt="AizawaNotes" width="841" height="84">\n'
             f'<p>アイザワノーツ合同会社</p>\n<p>© AizawaNotes, LLC</p>\n</div>\n'
             f'<nav aria-label="会社の情報">\n{links}\n</nav>\n</div>\n</footer>\n<!-- /footer -->')
 
