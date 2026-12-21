@@ -380,3 +380,7 @@ h2.eyebrow { font-weight: 500; }
 .about-grid p { line-height: 1.9; }
 .more-link { color: var(--accent); font-size: 15px; }
 @media (max-width: 640px) { .about-grid { grid-template-columns: 1fr; gap: 12px; } }
+.about-logo { margin: 0 0 20px; }
+.about-logo img { width: 150px; height: auto; display: block; }
+.about-logo figcaption { margin-top: 12px; font-size: 12.5px; line-height: 1.9; color: var(--ink-3); }
+@media (max-width: 640px) { .about-logo img { width: 120px; } }
