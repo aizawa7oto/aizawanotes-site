@@ -31,6 +31,7 @@ CHOIRS = [
 ]
 
 FOOTER_LINKS = [
+    ("index.html#about", "アイザワノーツとは"),
     ("contact/index.html#company", "会社概要"),
     ("profile-kit/index.html", "プロフィール資料（主催者の方へ）"),
     ("en/index.html", "English"),
