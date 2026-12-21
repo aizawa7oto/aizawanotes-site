@@ -373,3 +373,10 @@ h2.eyebrow { font-weight: 500; }
 .choir-sns { align-items: center; }
 .choir-sns .member-btn { min-height: 44px; padding: 0 18px; margin-left: 10px; font-size: 14px; white-space: nowrap; }
 @media (min-width: 641px) { .page-head .wrap.choir-head { flex-wrap: wrap; row-gap: 16px; } .choir-head-text .title-page { white-space: nowrap; } }
+
+/* トップ「アイザワノーツとは」（2026-12-21） */
+.about-band { background: var(--paper); border-bottom: 1px solid rgba(0,0,0,.06); }
+.about-grid { display: grid; grid-template-columns: 320px 1fr; gap: 40px; align-items: start; }
+.about-grid p { line-height: 1.9; }
+.more-link { color: var(--accent); font-size: 15px; }
+@media (max-width: 640px) { .about-grid { grid-template-columns: 1fr; gap: 12px; } }
