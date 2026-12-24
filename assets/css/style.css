@@ -384,3 +384,7 @@ h2.eyebrow { font-weight: 500; }
 .about-logo img { width: 150px; height: auto; display: block; }
 .about-logo figcaption { margin-top: 10px; font-size: 10.5px; line-height: 1.75; letter-spacing: 0.04em; color: var(--ink-3); }
 @media (max-width: 640px) { .about-logo img { width: 120px; } }
+
+/* 団員募集の注意書き（2026-12-24） */
+.join-notes { margin: 0; padding-left: 1.2em; line-height: 1.8; color: var(--ink-3); }
+.join-notes li + li { margin-top: 4px; }
