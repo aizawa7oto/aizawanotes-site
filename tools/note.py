@@ -89,7 +89,7 @@ def render(posts):
         if old.name not in keep:
             old.unlink()
     return f"""<!-- note -->
-<section class="section-sm">
+<section class="section-sm bg-sand">
 <div class="wrap stack-lg">
 <div class="row" style="justify-content: space-between; align-items: flex-end; gap: 24px">
 <div class="stack-sm measure">
