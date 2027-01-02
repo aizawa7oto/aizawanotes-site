@@ -37,6 +37,7 @@ NAOTO_SNS = [
     "https://x.com/aizawa7010",
     "https://www.instagram.com/aizawa7oto",
     "https://www.facebook.com/naotoaizawa",
+    "https://note.com/aizawa7oto",
 ]
 
 PERSON = {

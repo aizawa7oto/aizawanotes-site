@@ -1,0 +1,25 @@
+# トップの「note 最新の記事」を、毎日 自動で最新の3本に入れ替える（tools/note.py）。記事が0本のうちは欄を出さない
+name: note 最新の記事の更新
+on:
+  schedule:
+    - cron: "43 21 * * *"   # 毎日 日本時間 6:43
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: note-update
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 tools/note.py
+      - name: 変わっていればコミット
+        run: |
+          git add -A index.html assets/img/note
+          if git diff --cached --quiet; then echo "変わりなし"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -m "トップの note 最新の記事を更新（自動）"
+          git pull --rebase origin main
+          git push origin HEAD:main
